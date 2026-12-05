@@ -1,5 +1,13 @@
 # Чек на удачу
 
+## Engineering overview (English)
+
+Technical assignment: Django application for submitting receipts and reviewing their status. The backend enforces duplicate constraints and ownership, validates images and supports staff moderation. Includes Django tests and a Docker development environment.
+
+**Review:** [receipt model](receipts/models.py), [views and access checks](receipts/views.py), [tests](receipts/test_receipts.py).
+
+---
+
 ## О проекте
 
 Небольшое приложение промо-акции. Покупатель регистрирует чек, модератор проверяет его в Django admin, а покупатель видит результат в личном кабинете.
